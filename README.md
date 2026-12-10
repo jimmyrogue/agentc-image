@@ -5,7 +5,7 @@ Personal extended container image for [agentc](https://github.com/laosb/agentc) 
 ## Included extras
 
 - Python toolchain: `python3`, `python3-venv`, `python3-pip`, `uv`
-- JavaScript toolchain: `node` (22 LTS), `npm`, `pnpm`
+- JavaScript toolchain: `node` (24 LTS), `npm`, `pnpm`
 - GitHub CLI: `gh`
 - Media & image tools: `ffmpeg` (with `ffprobe`), `imagemagick`
 - CLI & build utilities: `file`, `tree`, `sqlite3`, `fd` (`fd-find`), `build-essential`, `pkg-config`

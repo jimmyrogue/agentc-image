@@ -20,8 +20,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   && ln -sf /usr/bin/fdfind /usr/local/bin/fd \
   && rm -rf /var/lib/apt/lists/*
 
-# Node.js 22 LTS + pnpm (also required by Node-based MCP plugins like context-mode)
-RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+# Node.js 24 LTS + pnpm (satisfies context-mode >=24.15.0)
+RUN curl -fsSL https://deb.nodesource.com/setup_24.x | bash - \
   && apt-get install -y --no-install-recommends nodejs \
   && npm install -g pnpm \
   && rm -rf /var/lib/apt/lists/*
