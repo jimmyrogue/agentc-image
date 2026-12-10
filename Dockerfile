@@ -6,6 +6,8 @@ LABEL org.opencontainers.image.description="Personal extended development image 
 ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    locales \
+    tzdata \
     python3 \
     python3-venv \
     python3-pip \
@@ -17,6 +19,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     fd-find \
     build-essential \
     pkg-config \
+  && sed -i 's/^# *\(en_US.UTF-8\)/\1/' /etc/locale.gen \
+  && locale-gen en_US.UTF-8 \
   && ln -sf /usr/bin/fdfind /usr/local/bin/fd \
   && rm -rf /var/lib/apt/lists/*
 
