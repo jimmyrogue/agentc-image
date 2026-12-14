@@ -4,8 +4,9 @@ FROM ghcr.io/laosb/claudec:latest
 LABEL org.opencontainers.image.source="https://github.com/jimmyrogue/agentc-image"
 LABEL org.opencontainers.image.description="Full-featured Linux cloud dev workstation image for agentc (Claude Code, Codex, AGY)"
 
-ENV DEBIAN_FRONTEND=noninteractive \
-    LANG=en_US.UTF-8 \
+ARG DEBIAN_FRONTEND=noninteractive
+
+ENV LANG=en_US.UTF-8 \
     LC_ALL=en_US.UTF-8 \
     LANGUAGE=en_US:en \
     TZ=America/Los_Angeles \
